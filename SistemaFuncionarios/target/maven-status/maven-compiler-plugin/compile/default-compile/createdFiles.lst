@@ -1,0 +1,8 @@
+br\com\sistema\dao\FuncionarioDAO.class
+br\com\sistema\dao\TesteCadastro.class
+br\com\sistema\JakartaRestConfiguration.class
+br\com\sistema\model\Funcionario.class
+br\com\sistema\resources\JakartaEE10Resource.class
+br\com\sistema\connection\Conexao.class
+br\com\sistema\connection\TesteConexao.class
+br\com\sistema\controller\FuncionarioController.class

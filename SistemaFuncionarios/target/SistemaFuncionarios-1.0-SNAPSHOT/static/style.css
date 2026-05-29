@@ -1,0 +1,213 @@
+* {
+    box-sizing: border-box;
+}
+
+
+a {
+    text-decoration: none;
+}
+
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+
+input:focus {
+    border-color: #0066ff;
+}
+
+body {
+    background: whitesmoke;
+}
+
+/* CADASTRO */
+.box-cad {
+    background: white;
+    border-radius: 12px;
+    padding: 40px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    width: 500px;
+    margin: 0 auto;
+}
+
+.cad-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.but-cad {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #0066ff;
+    color: white;
+    cursor: pointer;
+}
+
+.but-cad:hover {
+    background: #0052cc;
+}
+
+.area-cad {
+    width: 500px;
+    margin: 0 auto;
+}
+
+.but-voltar:hover {
+    text-decoration: underline;
+}
+
+.but-voltar {
+    display: inline-block;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: gray;
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+    text-decoration: none;
+    margin-bottom: 15px;
+}
+
+/* FUNCIONÁRIOS */
+.area-func {
+    width: 900px;
+    margin: 0 auto;
+}
+
+.topo-func {
+    margin-bottom: 15px;
+}
+
+.box-func {
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.barra-busca {
+    display: flex;
+    align-items: end;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.campo-busca {
+    flex: 1;
+}
+
+.campo-busca label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.but-buscar {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #0066ff;
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.but-buscar:hover {
+    background: #0052cc;
+}
+
+.tabela-func {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tabela-func th {
+    background: #f1f5f9;
+    padding: 14px;
+    text-align: left;
+    color: #334155;
+}
+
+.tabela-func td {
+    padding: 14px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.tabela-func tr:hover {
+    background: #f8fafc;
+}
+
+.acoes-tabela {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.icone-acao img {
+    width: 24px;
+    height: 24px;
+    transition: 0.2s;
+}
+
+.icone-acao:hover img {
+    transform: scale(1.15);
+}
+.but-cadastrar {
+    display: inline-block;
+    background: #0066ff;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.but-cadastrar:hover {
+    background: #0052cc;
+    transform: translateY(-2px);
+}
+
+
+/* EDITAR */
+.but-salvar {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #f59e0b;
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.but-salvar:hover {
+    background: #d97706;
+}
+
+input[readonly] {
+    background: #f1f5f9;
+    color: #64748b;
+    cursor: not-allowed;
+}
